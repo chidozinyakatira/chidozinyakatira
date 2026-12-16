@@ -15,8 +15,6 @@ A ship / don't-ship recommendation from 90,189 players.
 **[GDP Forecasting](https://github.com/chidozinyakatira/gdp-forecasting-economic-volatility)**: ARIMA, Holt's and VECM under economic volatility.
 My Honours research.
 
-**[African Economic Intelligence Pipeline](https://github.com/chidozinyakatira/african-econ-pipeline)**: World Bank indicators for
-48 African countries. BigQuery, dbt, Airflow, Power BI.
 
 ## Tools
 Python · SQL · R · BigQuery · dbt · Airflow · Docker · Power BI
